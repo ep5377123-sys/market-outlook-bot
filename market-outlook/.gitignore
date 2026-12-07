@@ -1,0 +1,6 @@
+.venv/
+.env
+outlook.log
+cron.log
+__pycache__/
+.pytest_cache/
